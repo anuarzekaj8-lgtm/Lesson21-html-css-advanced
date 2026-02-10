@@ -1,0 +1,42 @@
+/* @media(min-width:600px){
+    body{
+        background: #00014e;
+        color: white;
+    }
+} */
+
+@media all and (max-width:600px){
+    body{
+        background: #00014e;
+        color: white;
+    }
+}
+
+h1{
+    border: 2px solid black;
+    padding: 20px;
+}
+
+@media all and (orientation: landscape){
+    h1{
+        font-size: 80px;
+    }
+}
+
+@media all and (orientation: portrait){
+    h1{
+        font-size: 80px;
+    }
+}
+
+@media (min-with:600px) and (max-with:900px){
+    img{
+        display: none;
+    }
+}
+
+@media(min-with:600px){
+    p{
+        column-count: 2;
+    }
+}
